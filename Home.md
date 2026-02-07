@@ -1,1 +1,1 @@
-Welcome to the Echo-VR-Server-Error-Monitoring-Windows wiki!
+View the setup guide [here](https://github.com/EchoTools/Echo-VR-Server-Error-Monitoring-Windows/wiki/Setup-Guide)
