@@ -19,7 +19,7 @@
 > The password used in your config file should not be any password you typically use.
 
 2. Set your server machine's connection to a private network in Settings > Network & Internet > Properties > Private Network
-3. Give your server machine has a static IP on your local network. (e.g., 192.168.1.100, 10.0.0.100, etc.)
+3. Give your server machine a static IP on your local network. (e.g., 192.168.1.100, 10.0.0.100, etc.)
 
 > [!TIP]
 > Check if your IP address is behind a CGNAT. (See google/chatgpt for details)
