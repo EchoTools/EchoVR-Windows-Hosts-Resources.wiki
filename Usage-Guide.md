@@ -3,9 +3,12 @@
 This script will automatically handle crashes/errors and auto-restart your server instances when necessary.
 
 > [!TIP]
-> Before starting, allow script execution by running `Set-ExecutionPolicy Bypass` in an admin terminal.
+> Before starting, allow script execution by running `Set-ExecutionPolicy Bypass` in an admin powershell terminal.
 
-To get started, open a terminal and type `pwsh C:\path\to\script\ready-at-dawn-echo-arena\EchoVR-Server-Monitor.ps1`.
+If you aren't sure you have PowerShell 7 installed, simply `right click > Run with Powershell` to get started.
+
+If you have PS7 installed, launch the monitor by creating a batch file with the following line:
+<br>`start /min pwsh -windowstyle hidden -file C:\path\to\script\ready-at-dawn-echo-arena\EchoVR-Server-Monitor.ps1`
 
 Right-click the system tray icon to open the menu. Click on `Edit Monitor Configuration` to set your number of server instances, startup arguments, timestep, and more.
 
