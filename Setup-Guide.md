@@ -1,4 +1,8 @@
 # Windows Server Host Setup
+
+The server setup python program will offer a much more streamlined setup experience. 
+<br>If you don't want to (or can't) use it, you can follow this guide to achieve the same result.
+
 1. On your usual client machine (different from your intended server machine), navigate to:
 <br>`C:\Program Files\Oculus\Software\Software\ready-at-dawn-echo-arena\_local\config.json` (for PC), OR
 <br>`/sdcard/readyatdawn/config.json` (for Quest).
