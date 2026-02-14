@@ -18,4 +18,4 @@ Close any old instances (make sure nobody's using them!) and allow the monitor t
 
 For the time being, there will be no .exe release. Sit tight!
 
-<img width="249" height="162" alt="{576323F5-C611-4566-9BE7-061C4F415E58}" src="https://github.com/user-attachments/assets/dd4a59ad-9085-41ca-9453-114e31744c32" />
+<img width="254" height="260" alt="{0BC0D2C3-249D-4C6B-9908-9C5EC5C2C93D}" src="https://github.com/user-attachments/assets/64d60f16-9a87-4d3d-9c24-8c70a3e09406" />
