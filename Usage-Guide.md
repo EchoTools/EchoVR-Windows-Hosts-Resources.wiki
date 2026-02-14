@@ -5,7 +5,6 @@ This script will automatically handle crashes/errors and auto-restart your serve
 > [!TIP]
 > Before starting, allow script execution by running `Set-ExecutionPolicy Bypass` in an admin terminal.
 
-### Usage
 Open a terminal and type `pwsh C:\path\to\script\EchoVR-Server-Monitor.ps1`.
 
 Right-click the system tray icon to open the menu. Click on `Edit Monitor Configuration` to set your number of server instances, startup arguments, timestep, and more.
