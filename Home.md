@@ -1,1 +1,3 @@
-View the setup guide [here](https://github.com/EchoTools/Echo-VR-Server-Error-Monitoring-Windows/wiki/Setup-Guide)
+View the setup guide for new hosts [here](https://github.com/EchoTools/EchoVR-Windows-Hosts-Resources/wiki/Setup-Guide).
+
+View the usage guide for existing hosts [here](https://github.com/EchoTools/EchoVR-Windows-Hosts-Resources/wiki/Usage-Guide).
