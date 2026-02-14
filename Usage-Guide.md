@@ -9,6 +9,8 @@ To get started, open a terminal and type `pwsh C:\path\to\script\ready-at-dawn-e
 
 Right-click the system tray icon to open the menu. Click on `Edit Monitor Configuration` to set your number of server instances, startup arguments, timestep, and more.
 
+Close any old instances (make sure nobody's using them!) and allow the monitor to relaunch them to use your new settings.
+
 > [!NOTE]
 > By default, the monitor will check for updates on startup.
 ><br>If you run this script as a powershell (.ps1) file, it will look for a newer .ps1 file in the releases tab.
