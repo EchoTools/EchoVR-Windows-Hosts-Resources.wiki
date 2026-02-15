@@ -29,12 +29,12 @@ The Stat Tracker will integrate automatically with the server monitor, if instal
 
 > [!NOTE]
 > If you're running the .ps1 version of the monitor, it will look for a .py version of the stat tracker. Vice versa for binaries.
-><br>The .py version requires you to have python installed, in addition to the customtkinter, requests, and matplotlib libraries.
+><br>The .ps1 monitor will automatically install python 3.13 and required libraries in a venv for you.
 
 If it's your first time using the stat tracker, click the "Import Log Data" button to parse your server's logs.
 
 Everything in `\_local\r14logs` and `\_local\r14logs\old` will be imported.
 
-The 'Players Served' count is not unique players (yet); it's counting the number of times any player joined any session on your server.
+As of version 2.1.1, the 'Players Served' metric is counting unique players within the selected timeframe.
 
 <img width="1200" height="550" alt="{AD2DDFD6-7785-4714-AC6B-B0AEACFBE762}" src="https://github.com/user-attachments/assets/05c234f6-2062-415e-ba3b-3e45c332987a" />
