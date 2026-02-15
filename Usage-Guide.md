@@ -28,7 +28,7 @@ For the time being, there will be no .exe release. Sit tight!
 The Stat Tracker will integrate automatically with the server monitor, if installed. Just click on its option in the system tray to install or run it.
 
 > [!NOTE]
-> If you're running the .ps1 version of the monitor, it will only look for a .py version of the stat tracker. Vice versa for binaries.
+> If you're running the .ps1 version of the monitor, it will look for a .py version of the stat tracker. Vice versa for binaries.
 ><br>The .py version requires you to have python installed, in addition to the customtkinter, requests, and matplotlib libraries.
 
 If it's your first time using the stat tracker, click the "Import Log Data" button to parse your server's logs.
