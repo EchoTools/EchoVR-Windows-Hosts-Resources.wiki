@@ -1,7 +1,9 @@
 # Legacy Echo VR Server Monitor
 This version of the monitor (Echo-VR-Server-Error-Monitoring-OLD.ps1) is no longer being developed on and is kept around only for reference purposes. 
 
-While it does work, it's missing a bunch of the features and flexibility that the new script offers. Any PRs should be directed to the new monitor.
+While it does work, it's missing a bunch of the features and flexibility that the new script offers.
+
+You're welcome to use it if you need something especially lightweight, but then again you wouldn't be hosting on Windows if that were a real concern.
 
 ## Echo-VR-Server-Error-Monitoring
 
