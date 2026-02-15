@@ -1,4 +1,4 @@
-# Server Monitor Usage Guide
+# Server Monitor Usage
 
 This script will automatically handle crashes/errors and auto-restart your server instances when necessary.
 
@@ -23,7 +23,7 @@ For the time being, there will be no .exe release. Sit tight!
 
 <img width="254" height="260" alt="{0BC0D2C3-249D-4C6B-9908-9C5EC5C2C93D}" src="https://github.com/user-attachments/assets/64d60f16-9a87-4d3d-9c24-8c70a3e09406" />
 
-# Server Stat Tracker Usage Guide
+# Server Stat Tracker Usage
 
 The Stat Tracker will integrate automatically with the server monitor, if installed. Just click on its option in the system tray to install or run it.
 
