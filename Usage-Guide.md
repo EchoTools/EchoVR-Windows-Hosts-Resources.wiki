@@ -35,4 +35,6 @@ If it's your first time using the stat tracker, click the "Import Log Data" butt
 
 Everything in `\_local\r14logs` and `\_local\r14logs\old` will be imported.
 
+The 'Players Served' count is not unique players (yet); it's counting the number of times any player joined any session on your server.
+
 <img width="1200" height="550" alt="{AD2DDFD6-7785-4714-AC6B-B0AEACFBE762}" src="https://github.com/user-attachments/assets/05c234f6-2062-415e-ba3b-3e45c332987a" />
