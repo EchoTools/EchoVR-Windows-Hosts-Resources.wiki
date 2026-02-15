@@ -30,7 +30,7 @@ The Stat Tracker will integrate automatically with the server monitor, if instal
 
 > [!NOTE]
 > If you're running the .ps1 version of the monitor, it will look for a .py version of the stat tracker. Vice versa for binaries.
-><br>The .ps1 monitor will automatically install python 3.13 and the required libraries in a venv for you.
+><br>The .ps1 monitor will automatically install python 3.13 and the required libraries after downloading the stat tracker.
 
 If it's your first time using the stat tracker, click the "Import Log Data" button to parse your server's logs.
 
