@@ -21,7 +21,7 @@ Close any old instances (make sure nobody's using them!) and allow the monitor t
 
 For the time being, there will be no .exe release. Sit tight!
 
-<img width="254" height="260" alt="{0BC0D2C3-249D-4C6B-9908-9C5EC5C2C93D}" src="https://github.com/user-attachments/assets/64d60f16-9a87-4d3d-9c24-8c70a3e09406" />
+<img width="1629" height="1002" alt="{AD2DDFD6-7785-4714-AC6B-B0AEACFBE762}" src="https://github.com/user-attachments/assets/d597495e-15d5-4241-af68-fdf050c84771" />
 
 # Server Stat Tracker Usage
 
@@ -34,3 +34,5 @@ The Stat Tracker will integrate automatically with the server monitor, if instal
 If it's your first time using the stat tracker, click the "Import Log Data" button to parse your server's logs.
 
 Everything in `\_local\r14logs` and `\_local\r14logs\old` will be imported.
+
+<img width="1629" height="1002" alt="{AD2DDFD6-7785-4714-AC6B-B0AEACFBE762}" src="https://github.com/user-attachments/assets/05c234f6-2062-415e-ba3b-3e45c332987a" />
