@@ -29,7 +29,7 @@ The Stat Tracker will integrate automatically with the server monitor, if instal
 
 > [!NOTE]
 > If you're running the .ps1 version of the monitor, it will only look for a .py version of the stat tracker.
-><br>The .py version requires you to have python installed (duh) in addition to the customtkinter, requests, and matplotlib libraries installed.
+><br>The .py version requires you to have python installed (duh) in addition to the customtkinter, requests, and matplotlib libraries.
 
 If it's your first time using the stat tracker, click the "Import Log Data" button to parse your server's logs.
 
