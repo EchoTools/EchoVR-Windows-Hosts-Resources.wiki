@@ -21,7 +21,8 @@ Close any old instances (make sure nobody's using them!) and allow the monitor t
 
 For the time being, there will be no .exe release. Sit tight!
 
-<img width="320" height="330" alt="{05773750-28FD-4D72-AFCE-70CF1924AA60}" src="https://github.com/user-attachments/assets/117fb980-f557-4970-a0d3-ea49f92f3aac" />
+<img width="269" height="259" alt="{1F8ADAD3-C230-4D9F-8FF3-C0903FBE1F5D}" src="https://github.com/user-attachments/assets/92cdb91a-568b-4cb0-80cd-4932219f8879" />
+
 
 # Server Stat Tracker Usage
 
@@ -37,4 +38,5 @@ Everything in `\_local\r14logs` and `\_local\r14logs\old` will be imported.
 
 As of version 2.1.1, the 'Players Served' metric is counting unique players within the selected timeframe.
 
-<img width="1200" height="550" alt="{AD2DDFD6-7785-4714-AC6B-B0AEACFBE762}" src="https://github.com/user-attachments/assets/05c234f6-2062-415e-ba3b-3e45c332987a" />
+<img width="1226" height="754" alt="{DCFA73E8-DAD0-4620-AADC-3A7AC6F8823B}" src="https://github.com/user-attachments/assets/26d222b5-02f1-45d2-8fcd-772d1e5cc024" />
+
