@@ -38,5 +38,5 @@ Everything in `\_local\r14logs` and `\_local\r14logs\old` will be imported.
 
 As of version 2.1.1, the 'Players Served' metric is counting unique players within the selected timeframe.
 
-<img width="1226" height="754" alt="{DCFA73E8-DAD0-4620-AADC-3A7AC6F8823B}" src="https://github.com/user-attachments/assets/26d222b5-02f1-45d2-8fcd-772d1e5cc024" />
+<img width="1226" height="554" alt="{DCFA73E8-DAD0-4620-AADC-3A7AC6F8823B}" src="https://github.com/user-attachments/assets/26d222b5-02f1-45d2-8fcd-772d1e5cc024" />
 
