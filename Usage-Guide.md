@@ -2,6 +2,11 @@
 
 This script will automatically handle crashes/errors and auto-restart your server instances when necessary.
 
+## Binary (.exe) Version Usage
+For the time being, there will be no .exe release. Sit tight!
+
+## Script (.ps1) Version Usage
+
 > [!TIP]
 > Before starting, allow script execution by running `Set-ExecutionPolicy Bypass` in an admin powershell terminal.
 >
@@ -22,7 +27,5 @@ Close any old instances (make sure nobody's using them!) and allow the monitor t
 > By default, the monitor will check for updates on startup.
 ><br>If you run this script as a powershell (.ps1) file, it will look for a newer .ps1 file in the releases tab.
 ><br>If you run this script as a binary (.exe), it will look for a newer .exe file instead.
-
-For the time being, there will be no .exe release. Sit tight!
 
 <img width="269" height="272" alt="{C1ABC0C0-9E05-45DB-BAFF-098301D13004}" src="https://github.com/user-attachments/assets/7fda6404-37e0-4b17-a1da-20990e5eda0c" />
