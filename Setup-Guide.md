@@ -7,7 +7,7 @@ The server setup python program will offer a much more streamlined setup experie
 
 1. On your usual client machine (different from your intended server machine), navigate to:
 <br>`C:\Program Files\Oculus\Software\Software\ready-at-dawn-echo-arena\_local\config.json` (for PC), OR
-<br>`/sdcard/readyatdawn/config.json` (for Quest).
+<br>`/sdcard/readyatdawn/config.json` (or wherever it is for Quest).
 <br>Replace the contents of the config file with the following, and update it with your own information:
 ```
 {
