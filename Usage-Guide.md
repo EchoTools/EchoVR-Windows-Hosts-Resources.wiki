@@ -18,7 +18,7 @@ If you aren't sure whether you have PowerShell 7 installed, the script will grab
 <br>Simply `right click > Run with Powershell` to get started.
 
 Once you have PS7 installed, launch the monitor by creating a batch file with the following line:
-<br>_(If you configured your server with the setup program, it will have done this for you already)_
+<br>_(If you used the setup program, it will have done this for you already)_
 ```
 start /min pwsh -windowstyle hidden -file C:\path\to\script\ready-at-dawn-echo-arena\EchoVR-Server-Monitor.ps1
 ```
