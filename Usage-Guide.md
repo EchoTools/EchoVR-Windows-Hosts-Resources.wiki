@@ -14,9 +14,10 @@ For the time being, there will be no .exe release. Sit tight!
 >
 > If you configured your server using the setup program and selected the .ps1 to download, it will have done this for you already.
 
-If you aren't sure whether you have PowerShell 7 installed, simply `right click > Run with Powershell` to get started.
+If you aren't sure whether you have PowerShell 7 installed, the script will grab it for you.
+<br>Simply `right click > Run with Powershell` to get started.
 
-If you have PS7 installed, launch the monitor by creating a batch file with the following line:
+Once you have PS7 installed, launch the monitor by creating a batch file with the following line:
 ```
 start /min pwsh -windowstyle hidden -file C:\path\to\script\ready-at-dawn-echo-arena\EchoVR-Server-Monitor.ps1
 ```
