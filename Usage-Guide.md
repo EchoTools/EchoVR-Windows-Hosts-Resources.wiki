@@ -12,7 +12,7 @@ For the time being, there will be no .exe release. Sit tight!
 > [!TIP]
 > Before starting, allow script execution by running `Set-ExecutionPolicy Bypass` in an admin powershell terminal.
 >
-> If you configured your server using the setup program, it will have done this for you already.
+> If you configured your server using the setup program and selected the .ps1 to download, it will have done this for you already.
 
 If you aren't sure whether you have PowerShell 7 installed, simply `right click > Run with Powershell` to get started.
 
