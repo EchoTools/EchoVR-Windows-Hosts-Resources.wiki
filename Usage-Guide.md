@@ -22,21 +22,3 @@ Close any old instances (make sure nobody's using them!) and allow the monitor t
 For the time being, there will be no .exe release. Sit tight!
 
 <img width="269" height="259" alt="{1F8ADAD3-C230-4D9F-8FF3-C0903FBE1F5D}" src="https://github.com/user-attachments/assets/92cdb91a-568b-4cb0-80cd-4932219f8879" />
-
-
-# Server Stat Tracker Usage
-
-The Stat Tracker will integrate automatically with the server monitor, if installed. Just click on its option in the system tray to install or run it.
-
-> [!NOTE]
-> If you're running the .ps1 version of the monitor, it will look for a .py version of the stat tracker. Vice versa for binaries.
-><br>The .ps1 monitor will automatically install python 3.13 and the required libraries after downloading the stat tracker.
-
-If it's your first time using the stat tracker, click the "Import Log Data" button to parse your server's logs.
-
-Everything in `\_local\r14logs` and `\_local\r14logs\old` will be imported.
-
-As of version 2.1.1, the 'Players Served' metric is counting unique players within the selected timeframe.
-
-<img width="1226" height="554" alt="{DCFA73E8-DAD0-4620-AADC-3A7AC6F8823B}" src="https://github.com/user-attachments/assets/26d222b5-02f1-45d2-8fcd-772d1e5cc024" />
-
