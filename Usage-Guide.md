@@ -4,11 +4,15 @@ This script will automatically handle crashes/errors and auto-restart your serve
 
 > [!TIP]
 > Before starting, allow script execution by running `Set-ExecutionPolicy Bypass` in an admin powershell terminal.
+>
+> If you configured your server using the setup program, it will have done this for you already.
 
-If you aren't sure you have PowerShell 7 installed, simply `right click > Run with Powershell` to get started.
+If you aren't sure whether you have PowerShell 7 installed, simply `right click > Run with Powershell` to get started.
 
 If you have PS7 installed, launch the monitor by creating a batch file with the following line:
-<br>`start /min pwsh -windowstyle hidden -file C:\path\to\script\ready-at-dawn-echo-arena\EchoVR-Server-Monitor.ps1`
+```
+start /min pwsh -windowstyle hidden -file C:\path\to\script\ready-at-dawn-echo-arena\EchoVR-Server-Monitor.ps1
+```
 
 Right-click the system tray icon to open the menu. Click on `Edit Monitor Configuration` to set your number of server instances, startup arguments, timestep, and more.
 
@@ -21,4 +25,4 @@ Close any old instances (make sure nobody's using them!) and allow the monitor t
 
 For the time being, there will be no .exe release. Sit tight!
 
-<img width="425" height="336" alt="{B7C51C72-4FBB-48C9-A948-FFDD7DA25B33}" src="https://github.com/user-attachments/assets/ebb9b274-7dab-4270-98ab-7374c5c16473" />
+<img width="269" height="272" alt="{C1ABC0C0-9E05-45DB-BAFF-098301D13004}" src="https://github.com/user-attachments/assets/7fda6404-37e0-4b17-a1da-20990e5eda0c" />
