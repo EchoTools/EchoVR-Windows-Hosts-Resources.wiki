@@ -4,12 +4,12 @@ This script will automatically handle crashes/errors and auto-restart your serve
 
 After you complete the initial setup, no action is needed on your part.
 
-## Binary (.exe) Version Usage
+## Binary (.exe) Info
 For the time being, there will be no .exe release.
 
 If you'd like, you can compile it yourself (the code is meant to be script- and binary-friendly) using a tool like PS2EXE.
 
-## Script (.ps1) Version Usage
+## Script (.ps1) Info
 
 > [!TIP]
 > Before starting, allow script execution by running `Set-ExecutionPolicy Bypass` in an admin powershell terminal.
@@ -24,6 +24,8 @@ Once you have PS7 installed, launch the monitor by creating a batch file with th
 ```
 start /min pwsh -windowstyle hidden -file C:\path\to\script\ready-at-dawn-echo-arena\EchoVR-Server-Monitor.ps1
 ```
+
+## General Usage
 
 Right-click the system tray icon to open the menu. Click on `Edit Monitor Configuration` to set your number of server instances, startup arguments, timestep, and more.
 
