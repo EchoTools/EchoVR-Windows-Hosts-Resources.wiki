@@ -31,9 +31,9 @@ The server setup python program will offer a much more streamlined setup experie
 > Check if your IP address is behind a CGNAT. (See google/chatgpt for details)
 > <br>If you are behind a CGNAT, skip the port forwarding step, but have a domain/tunnel service ready to connect. (playit.gg, cloudflare, etc.)
 
-4. Forward port 6792 TCP/UDP to your server machine. For each additional gameserver you want to run, increase the max value by 1.
-<br>(e.g., for 3 servers, forward 6792-6794)
-5. Download the updated hosting files from the code tab (gunpatch.zip, dll/pnsradgameserver, dll/dbgcore) onto your server machine.
+4. Forward ports 6792-6793 TCP/UDP to your server machine. For each additional gameserver you want to run, increase the max value by 2.
+<br>(e.g., for 3 servers, forward 6792-6797)
+5. Download the updated server files from the code tab (gunpatch.zip, dll/pnsradgameserver.dll, dll/dbgcore.dll) onto your server machine.
 6. Copy the new `config.json` file you used to log in on your regular client machine to the PC config location on your server machine.
 
 > [!NOTE]
@@ -41,14 +41,8 @@ The server setup python program will offer a much more streamlined setup experie
 > <br>If you are hosting behind a domain or tunnel service (cloudflare, noip, playit, etc.), add `&serveraddr=IP:PORT` to the end of the `serverdb_host` line. Replace the `IP` and `PORT` values with the external IP and port of your domain/tunnel.
 
 7. Extract the contents of `gunpatch.zip` to `\...\ready_at_dawn_echo_arena\` and run `patch.bat`.
-8. Put `dbgcore.dll` and `pnsradgameserver.dll` in the `\...\ready_at_dawn_echo_arena\bin\win10\` directory. Replace any duplicate files.
-9. Download the server monitor to auto-restart in the event of a crash [here](https://github.com/EchoTools/Echo-VR-Server-Error-Monitoring-Windows/tree/main).
-10. On the first launch, check the echovr console window for a link code. You will only need to link your server once.
-
+8. Put `dbgcore.dll` and `pnsradgameserver.dll` in the `\...\ready_at_dawn_echo_arena\bin\win10\` directory. Replace duplicate files.
+9. Download the [server monitor](https://github.com/EchoTools/EchoVR-Windows-Hosts-Resources/releases/latest) to handle auto-start, updates, and more.
 
 ### Important things to note:
-__If you are running more than 3 servers__, go to `...\ready-at-dawn-echo-arena\sourcedb\rad15\json\r14\config\netconfig_dedicatedserver.json` and update `retries` to the number of servers you are running plus 1.
-
-
-### Optional, but highly recommended:
 - Ensure your router is not blocking P2P traffic to the server. This is especially necessary for hosts with UniFi hardware.
