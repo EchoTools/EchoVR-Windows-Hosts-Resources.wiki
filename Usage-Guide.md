@@ -1,6 +1,8 @@
 # Server Monitor Usage
 
-This script will automatically handle crashes/errors and auto-restart your server instances when necessary.
+This script will automatically handle crashes/errors and auto-restart your server instances, even after recovering from a power loss.
+
+After you complete the initial setup, no action is needed on your part.
 
 ## Binary (.exe) Version Usage
 For the time being, there will be no .exe release. Sit tight!
