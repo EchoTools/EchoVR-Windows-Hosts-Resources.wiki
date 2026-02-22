@@ -46,3 +46,20 @@ The server setup python program will offer a much more streamlined setup experie
 
 ### Important things to note:
 - Ensure your router is not blocking P2P traffic to the server. This is especially necessary for hosts with UniFi hardware.
+
+# Compiling Scripts
+
+If you don't want to wait for the binary releases of any of the tools here, you can easily compile them yourself.
+
+## Compiling The Setup Program
+
+1. Install the latest version of Python from either the Windows Store or the [Python Website](https://www.python.org/downloads/).
+2. Open a new terminal and install the required packages with the following command:
+```
+pip install pyinstaller customtkinter requests packaging
+```
+3. Then, compile the script to a .exe with PyInstaller like so:
+```
+python -m PyInstaller --noconsole --onefile --name "EchoVR-Server-Setup" "C:\path\to\EchoVR-Server-Setup.py"
+```
+4. The PyInstaller log will tell you where to find your .exe. Place it in the echo folder and run it to begin setup.
