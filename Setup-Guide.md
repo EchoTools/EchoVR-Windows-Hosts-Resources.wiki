@@ -63,3 +63,19 @@ python -m pip install pyinstaller customtkinter requests packaging
 python -m PyInstaller --noconsole --onefile --name "EchoVR-Server-Setup" "C:\path\to\EchoVR-Server-Setup.py"
 ```
 4. The PyInstaller log will tell you where to find your .exe. Place it in the echo folder and run it to begin setup.
+
+## Compiling The Monitor
+
+1. In an admin PowerShell terminal, first ensure that you've enabled script execution:
+```
+Set-ExecutionPolicy Bypass
+```
+2. Install PS2EXE:
+```
+Install-Module -name ps2exe
+```
+3. Compile the .ps1 with the following command:
+```
+Invoke-ps2exe "C:\path\to\EchoVR-Server-Monitor.ps1" "C:\path\to\desired\output\EchoVR-Server-Monitor.exe" -noconsole -nooutput
+```
+4. Place the binary in your echo folder and run.
