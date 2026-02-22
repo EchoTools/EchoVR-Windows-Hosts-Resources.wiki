@@ -79,3 +79,12 @@ Install-Module -name ps2exe
 Invoke-ps2exe "C:\path\to\EchoVR-Server-Monitor.ps1" "C:\path\to\desired\output\EchoVR-Server-Monitor.exe" -noconsole -nooutput
 ```
 4. Place the binary in your echo folder and run.
+
+# Information for TinyW10/W11
+
+Information courtesy of @pinched_nerve!
+
+- If installing python to compile the setup program, first download the .msix from the [python website](https://www.python.org/downloads/release/python-31312/).
+  - Then, install it using an admin powershell with the following command: ```Add-AppxPackage -Path "C:\path\to\yourfile.msix"```
+  - Then use the GUI to finish the install and add it to the system PATH. From there, you can follow the remaining instructions in the guide for compiling the script.
+- Install PowerShell 7 from the [Microsoft website](https://learn.microsoft.com/en-us/powershell/scripting/install/install-powershell-on-windows?view=powershell-7.5#msi).
