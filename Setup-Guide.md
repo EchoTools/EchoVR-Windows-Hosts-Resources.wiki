@@ -44,7 +44,7 @@ The server setup python program will offer a much more streamlined setup experie
 8. Put `dbgcore.dll` and `pnsradgameserver.dll` in the `\...\ready_at_dawn_echo_arena\bin\win10\` directory. Replace duplicate files.
 9. Download the [server monitor](https://github.com/EchoTools/EchoVR-Windows-Hosts-Resources/releases/latest) to handle auto-start, updates, and more.
 
-## Important things to note:
+## Important things to note
 - Ensure your router is not blocking P2P traffic to the server. This is especially necessary for hosts with UniFi hardware.
 
 # Compiling Scripts
