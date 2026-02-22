@@ -56,7 +56,7 @@ If you don't want to wait for the binary releases of any of the tools here, you 
 1. Install the latest version of Python from either the Windows Store or the [Python Website](https://www.python.org/downloads/).
 2. Open a new terminal and install the required packages with the following command:
 ```
-pip install pyinstaller customtkinter requests packaging
+python -m pip install pyinstaller customtkinter requests packaging
 ```
 3. Then, compile the script to a .exe with PyInstaller like so:
 ```
