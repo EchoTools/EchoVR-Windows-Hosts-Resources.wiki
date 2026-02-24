@@ -29,15 +29,13 @@ start /min pwsh -windowstyle hidden -file C:\path\to\script\ready-at-dawn-echo-a
 
 Right-click the system tray icon to open the menu. Click on `Edit Monitor Configuration` to set your number of server instances, startup arguments, timestep, and more.
 
-<img width="436" height="605" alt="{B4702993-4341-4B16-8B83-BC1ABAE7A1CB}" src="https://github.com/user-attachments/assets/1ef6826e-cc3c-406d-92e6-0ad0b15d3e5b" />
-
 Close any old instances (make sure nobody's using them!) and allow the monitor to relaunch them to use your new settings.
 
 > [!NOTE]
-> By default, the monitor will check for updates on startup.
+> By default, the monitor will check for updates on startup, and daily at midnight (local time).
 ><br>If you run this script as a script (.ps1), it will look for a newer .ps1 in releases.
 ><br>If you run this script as a binary (.exe), it will look for a newer .exe instead.
 
-<img width="317" height="267" alt="{29B4ACCE-F211-48D0-A0F6-23854EA6B584}" src="https://github.com/user-attachments/assets/0f91a8af-ba24-4fa1-80aa-386936884bf1" />
+<img width="451" height="274" alt="image" src="https://github.com/user-attachments/assets/f3145d3c-0358-47a6-84d0-52e91a32d79c" />
 
-If you can't see the gameserver and API ports on the instance line, (see above) simply close the affected instances and allow the monitor to restart them.
+If you can't see the gameserver and API ports on the instance line, simply close the affected instances and allow the monitor to restart them.
