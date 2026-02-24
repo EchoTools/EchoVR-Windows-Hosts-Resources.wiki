@@ -7,7 +7,7 @@ After you complete the initial setup, no action is needed on your part. If you u
 ## Binary (.exe) Info
 For the time being, there will be no .exe release.
 
-If you'd like, you can compile it yourself (the code is meant to be script- and binary-friendly) using a tool like PS2EXE.
+If you'd like to compile it yourself, see the wiki page on [compiling scripts](https://github.com/EchoTools/EchoVR-Windows-Hosts-Resources/wiki/Setup-Guide#compiling-scripts).
 
 ## Script (.ps1) Info
 
