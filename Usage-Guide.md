@@ -2,7 +2,7 @@
 
 This script will automatically handle crashes/errors and auto-restart your server instances, even after recovering from a power loss.
 
-After you complete the initial setup, no action is needed on your part.
+After you complete the initial setup, no action is needed on your part. If you used the python script to set up your server, there's no need to configure anything.
 
 ## Binary (.exe) Info
 For the time being, there will be no .exe release.
