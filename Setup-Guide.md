@@ -33,7 +33,7 @@ The server setup python program will offer a much more streamlined setup experie
 
 4. Forward ports 6792-6793 TCP/UDP to your server machine. For each additional gameserver you want to run, increase the max value by 2.
 <br>(e.g., for 3 servers, forward 6792-6797)
-5. Download the updated server files from the code tab (gunpatch.zip, dll/pnsradgameserver.dll, dll/dbgcore.dll) onto your server machine.
+5. Download the updated server files from the code tab (misc/gunpatch.zip, dll/pnsradgameserver.dll, dll/dbgcore.dll) onto your server machine.
 6. Copy the new `config.json` file you used to log in on your regular client machine to the PC config location on your server machine.
 
 > [!NOTE]
