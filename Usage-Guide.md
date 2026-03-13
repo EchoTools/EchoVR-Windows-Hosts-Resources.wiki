@@ -16,20 +16,13 @@ If you'd like to compile it yourself, see the wiki page on [compiling scripts](h
 >
 > If you used the setup program and selected the .ps1 to download, it will have done this for you already.
 
-If you aren't sure whether you have PowerShell 7 installed, the script will grab it for you.
-<br>Simply `right click > Run with Powershell` to get started.
-
-Once you have PS7 installed, launch the monitor by creating a batch file with the following line:
-<br>_(If you used the setup program, it will have done this for you already)_
-```
-start /min pwsh -windowstyle hidden -file C:\path\to\script\ready-at-dawn-echo-arena\EchoVR-Server-Monitor.ps1
-```
+To get started, Right Click on EchoVR-Server-Monitor.ps1 and click `Run with Powershell`. You will only need to do this once.
 
 ## General Usage
 
 Right-click the system tray icon to open the menu. Click on `Configure Settings` to set your number of server instances, startup arguments, timestep, and more.
 
-Close any old instances (make sure nobody's using them!) and allow the monitor to relaunch them to use your new settings.
+If you have API access enabled (on by default), it will automatically queue a restart for any old instances to use your new settings.
 
 > [!NOTE]
 > By default, the monitor will check for updates on startup, and daily at midnight (local time).
@@ -37,5 +30,3 @@ Close any old instances (make sure nobody's using them!) and allow the monitor t
 ><br>If you run this script as a binary (.exe), it will look for a newer .exe instead.
 
 <img width="451" height="274" alt="image" src="https://github.com/user-attachments/assets/f3145d3c-0358-47a6-84d0-52e91a32d79c" />
-
-If you can't see the gameserver and API ports on the instance line, simply close the affected instances and allow the monitor to restart them.
