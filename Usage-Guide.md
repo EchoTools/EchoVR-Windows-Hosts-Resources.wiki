@@ -29,4 +29,6 @@ If you have API access enabled (on by default), it will automatically queue a re
 ><br>If you run this script as a script (.ps1), it will look for a newer .ps1 in releases.
 ><br>If you run this script as a binary (.exe), it will look for a newer .exe instead.
 
-<img width="451" height="274" alt="image" src="https://github.com/user-attachments/assets/f3145d3c-0358-47a6-84d0-52e91a32d79c" />
+As long as the `Pause Server Spawning` option is unchecked, instances that are queued for a soft shutdown will be automatically restarted.
+
+<img width="625" height="290" alt="{D25CE603-5D28-4817-BCE9-DDCF010A95AA}" src="https://github.com/user-attachments/assets/2daf58c2-ece7-459f-9fd1-67653aa3532e" />
