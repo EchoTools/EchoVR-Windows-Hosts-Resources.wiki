@@ -20,7 +20,7 @@ To get started, Right Click on EchoVR-Server-Monitor.ps1 and click `Run with Pow
 
 ## General Usage
 
-Right-click the system tray icon to open the menu. Click on `Configure Settings` to set your number of server instances, startup arguments, timestep, and more.
+Right-click the system tray icon to open the menu. Click on `Configure Settings` to set your number of server instances, startup arguments, ports, and more.
 
 If you have API access enabled (on by default), it will automatically queue a restart for any old instances to use your new settings. Instances will only restart after all players have left.
 
