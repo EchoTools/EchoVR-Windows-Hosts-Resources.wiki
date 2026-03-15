@@ -3,7 +3,8 @@
 The server setup python program will offer a much more streamlined setup experience. 
 <br>If you don't want to (or can't) use it, you can follow this guide to achieve the same result.
 
-**This guide assumes you've already installed Echo via [Mia's Installer](https://github.com/marshmallow-mia/Echo-VR-Installer/releases).**
+> [!TIP]
+> This guide assumes you've played Echo before, and installed on your new machine via [Mia's Installer](https://github.com/marshmallow-mia/Echo-VR-Installer/releases).
 
 1. On your usual client machine (different from your intended server machine), navigate to:
 <br>`C:\Program Files\Oculus\Software\Software\ready-at-dawn-echo-arena\_local\config.json` (for PC), OR
