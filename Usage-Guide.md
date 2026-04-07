@@ -43,20 +43,21 @@ Here's a breakdown of all settings available in the Config GUI.
 <br>If you have API access disabled, you will need to restart your instances manually.
 
 - `Number of Instances`: The number of game servers you want to run.
-- `Base Port`: The lower value of your forwarded port range.
+- `Base Port`: The lower value of your forwarded port range. (e.g., 6792)
 - `Threads per Instance`: Controls the maximum number of CPU threads each instance is allowed to run.
   - Controls the `-numtaskthreads` launch flag. It's usually best to leave this alone.
 - `Server Timestep`: Sets the server's tick rate, or the frequency at which it handles game events. 
   - 180Hz is required for hosting competitive matches and will use more resources.
 - `Additional Args`: You can add additional launch arguments here, and the monitor will use them when spawning new instances.
-  - `-exitonerror` is hard-coded to be used internally and does not need to be added.
 - `Enable EchoVR API`: Enables the Echo API in the game's settings files.
+- `Automatically Restart Instances`: Adds -exitonerror to the launch arguments, which will kill processes that error/get stuck. 
+   - **This should not be disabled unless you know what you're doing.**
 
 ### Monitor Settings
 
 These settings only affect the server monitor itself and do not require instances to restart.
 
-- `Monitor Update Frequency`: How often (every X seconds) the monitor will update its values. This is used for things like API polling and spawning new instances.
+- `Monitor Update Frequency`: How often (every X seconds) the monitor will update. This is used for things like API polling and spawning new instances.
 - `Start with Windows`: When checked, creates a shortcut to launch the monitor in the startup folder. When unchecked, it deletes the shortcut.
 - `Auto-Archive Logs`: When checked, automatically moves and compresses inactive server logs to `\_local\r14logs\old\` and groups them by week.
   - Click `Archive Now` to run the archiving operation manually.
@@ -64,7 +65,7 @@ These settings only affect the server monitor itself and do not require instance
   - Click `Purge Now` to run the purging operation manually.
 - `Check Updates`: When checked, follows the cadence selected in the dropdown to automatically check for updates from GitHub.
   - Check for updates manually with the button in the `About` tab.
-- `Allow Monitor API Usage`: When checked, allows the monitor to access the EchoVR API on your active instances.
+- `Allow Monitor to use EchoVR API`: When checked, allows the monitor to access the EchoVR API on your active instances.
   - Uncheck if you need to ensure nothing is polling the API for your own purposes.
   - When unchecked, the `Lobby Info` and `Player Count` telemetry options (as well as Soft Shutdowns) will be disabled.
 - `Telemetry Visibility`: You can use the checkboxes in each column to customize the information shown in instance window titles and the system tray.
