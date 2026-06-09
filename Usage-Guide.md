@@ -49,7 +49,7 @@ Here's a breakdown of all settings available in the Config GUI.
   - 180Hz is required for hosting competitive matches and will use more resources.
 - `Additional Args`: You can add additional launch arguments here, and the monitor will use them when spawning new instances.
 - `Enable EchoVR API`: Enables the Echo API in the game's settings files.
-- `Automatically Restart Instances`: Adds -exitonerror to the launch arguments, which will kill processes that error/get stuck. 
+- `Automatically Restart Instances`: Adds `-exitonerror` to the launch arguments, which will kill processes that error/get stuck. 
    - **This should not be disabled unless you know what you're doing.**
 - `Port Mapping`: When set to `Automatic`, the monitor will increment Session/API ports starting from the value entered in the field (formerly `Base Port`).
    - When set to `Manual`, you must open the `Configure Ports` menu to set your ports manually.
