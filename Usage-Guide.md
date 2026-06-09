@@ -43,7 +43,6 @@ Here's a breakdown of all settings available in the Config GUI.
 <br>If you have API access disabled, you will need to restart your instances manually.
 
 - `Number of Instances`: The number of game servers you want to run.
-- `Base Port`: The lower value of your forwarded port range. (e.g., 6792)
 - `Threads per Instance`: Controls the maximum number of CPU threads each instance is allowed to run.
   - Controls the `-numtaskthreads` launch flag. It's usually best to leave this alone.
 - `Server Timestep`: Sets the server's tick rate, or the frequency at which it handles game events. 
@@ -52,6 +51,8 @@ Here's a breakdown of all settings available in the Config GUI.
 - `Enable EchoVR API`: Enables the Echo API in the game's settings files.
 - `Automatically Restart Instances`: Adds -exitonerror to the launch arguments, which will kill processes that error/get stuck. 
    - **This should not be disabled unless you know what you're doing.**
+- `Port Mapping`: When set to `Automatic`, the monitor will increment Session/API ports starting from the value entered in the field (formerly `Base Port`).
+   - When set to `Manual`, you must open the `Configure Ports` menu to set your ports manually.
 
 ### Monitor Settings
 
