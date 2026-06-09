@@ -53,6 +53,8 @@ Here's a breakdown of all settings available in the Config GUI.
    - **This should not be disabled unless you know what you're doing.**
 - `Port Mapping`: When set to `Automatic`, the monitor will increment Session/API ports starting from the value entered in the field (formerly `Base Port`).
    - When set to `Manual`, you must open the `Configure Ports` menu to set your ports manually.
+- `Guild Restriction`: Optional, auto-populates if entered in the setup program. Controls which VRCE guilds are allowed to use your server.
+   - Enter discord server IDs for the guild(s) you want to host for. For all guilds, leave this field blank. Separate multiple IDs with commas.
 
 ### Monitor Settings
 
