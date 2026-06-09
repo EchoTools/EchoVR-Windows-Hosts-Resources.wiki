@@ -30,7 +30,7 @@ The server setup python program will offer a much more streamlined setup experie
 
 > [!TIP]
 > Check if your IP address is behind a CGNAT. (See google/chatgpt for details)
-> <br>If you are behind a CGNAT, skip the port forwarding step, but have a domain/tunnel service ready to connect. (playit.gg, cloudflare, etc.)
+> <br>If you are behind a CGNAT, skip the port forwarding step, but have a domain/tunnel service ready to connect. (playit.gg, cloudflare, tailscale, etc.)
 
 4. Forward ports 6792-6793 TCP/UDP to your server machine. For each additional gameserver you want to run, increase the max value by 2.
 <br>(e.g., for 3 servers, forward 6792-6797)
