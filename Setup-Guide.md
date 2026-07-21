@@ -45,8 +45,8 @@ The server setup python program will offer a much more streamlined setup experie
 8. Put `dbgcore.dll` and `pnsradgameserver.dll` in the `\...\ready_at_dawn_echo_arena\bin\win10\` directory. Replace duplicate files.
 9. Download the [server monitor](https://github.com/EchoTools/EchoVR-Windows-Hosts-Resources/releases/latest) to handle auto-start, updates, and more.
 
-## Important things to note
-- Ensure your router is not blocking P2P traffic to the server. This is especially necessary for hosts with UniFi hardware.
+> [!NOTE]
+> Ensure your router is not blocking P2P traffic to the server. This is especially necessary for hosts with UniFi hardware.
 
 # Compiling Scripts
 
@@ -66,6 +66,9 @@ python -m PyInstaller --noconsole --onefile --name "EchoVR-Server-Setup" "C:\pat
 4. The PyInstaller log will tell you where to find your .exe. Place it in the echo folder and run it to begin setup.
 
 ## Compiling The Monitor
+
+> [!IMPORTANT]
+> If you use the binary version of the monitor, it will ONLY look for new binary versions when checking for updates.
 
 1. In an admin PowerShell terminal, first ensure that you've enabled script execution:
 ```
