@@ -76,4 +76,5 @@ These settings only affect the server monitor itself and do not require instance
   - When unchecked, the `Lobby Info` and `Player Count` telemetry options (as well as Soft Shutdowns) will be disabled.
 - `Idle Time until Auto-Restart`: When checked, the time entered (in minutes) will act as a threshold for total idle time of an instance before it gets queued for a restart.
    - Active sessions on an instance will pause that instance's timer.
+   - This is disabled by default to reduce excess load, but you can enable it if you're noticing your servers aren't really getting used during peak times.
 - `Telemetry Visibility`: You can use the checkboxes in each column to customize the information shown in instance window titles and the system tray.
