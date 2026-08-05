@@ -47,10 +47,13 @@ Here's a breakdown of all settings available in the Config GUI.
   - Controls the `-numtaskthreads` launch flag. It's usually best to leave this alone.
 - `Server Timestep`: Sets the server's tick rate, or the frequency at which it handles game events. 
   - 180Hz is required for hosting competitive matches and will use more resources.
+  - `Dynamic` just removes the timestep flags from the launch arguments. This lets each instance pick its timestep automatically.
 - `Additional Args`: You can add additional launch arguments here, and the monitor will use them when spawning new instances.
 - `Enable EchoVR API`: Enables the Echo API in the game's settings files.
-- `Automatically Restart Instances`: Adds `-exitonerror` to the launch arguments, which will kill processes that error/get stuck. 
-   - **This should not be disabled unless you know what you're doing.**
+- Instance Kill Conditions
+   - `Wait for Crash`: Adds `-exitonerror` to the launch arguments, which will kill processes that error/get stuck. 
+      - **This should be used unless you know what you're doing.**
+   - `Check logs for errors`: Manually parses the log files of each active instance for errors. Does not append `-exitonerror` to the launch arguments.
 - `Port Mapping`: When set to `Automatic`, the monitor will increment Session/API ports starting from the value entered in the field (formerly `Base Port`).
    - When set to `Manual`, you must open the `Configure Ports` menu to set your ports manually.
 - `Guild Restriction`: Optional, auto-populates if entered in the setup program. Controls which VRCE guilds are allowed to use your server.
@@ -71,4 +74,6 @@ These settings only affect the server monitor itself and do not require instance
 - `Allow Monitor to use EchoVR API`: When checked, allows the monitor to access the EchoVR API on your active instances.
   - Uncheck if you need to ensure nothing is polling the API for your own purposes.
   - When unchecked, the `Lobby Info` and `Player Count` telemetry options (as well as Soft Shutdowns) will be disabled.
+- `Idle Time until Auto-Restart`: When checked, the time entered (in minutes) will act as a threshold for total idle time of an instance before it gets queued for a restart.
+   - Active sessions on an instance will pause that instance's timer.
 - `Telemetry Visibility`: You can use the checkboxes in each column to customize the information shown in instance window titles and the system tray.
